@@ -1,0 +1,187 @@
+add_newline = false
+
+format = """
+[](fg:#CC0000)\
+[$os](fg:#FFFFFF bg:#AA0000)\
+[](fg:#AA0000 bg:#990000)\
+[](fg:#990000 bg:#AA0000)\
+[ $username](fg:#FFFFFF bg:#AA0000)\
+[](fg:#AA0000 bg:#880000)\
+[](fg:#880000 bg:#770000)\
+[](fg:#770000 bg:#660000)\
+[](fg:#660000 bg:#AA0000)\
+[](fg:#AA0000 bg:#AA0000)\
+[ $directory](fg:#FFFFFF bg:#AA0000)\
+[$git_branch](fg:#FFFFFF bg:#AA0000)\
+[](fg:#AA0000 bg:#770000)\
+[](fg:#770000 bg:#AA0000)\
+[󰨏 $cmd_duration](fg:#FFFFFF bg:#AA0000)\
+[](fg:#AA0000)\
+$fill\
+[](fg:#AA0000)\
+[󰥔 $time](fg:#FFFFFF bg:#AA0000)\
+[](fg:#AA0000 bg:#AA0000)\
+[](fg:#770000 bg:#AA0000)\
+[](fg:#880000 bg:#770000)\
+[](fg:#990000 bg:#880000)\
+[](fg:#AA0000 bg:#990000)\
+$python\
+$nodejs\
+$rust\
+$java\
+$golang\
+$php\
+$ruby\
+$c\
+$swift\
+$kotlin\
+$lua\
+$terraform\
+$docker_context\
+$haskell\
+$elixir\
+$dart\
+$zig\
+[](fg:#AA0000)
+$character
+"""
+
+palette = "BloodTear"
+
+[palettes.BloodTear]
+PRIM  = '#AA0000'
+SEC   = '#FFFFFF'
+GRAD0 = '#CC0000'
+GRAD1 = '#990000'
+GRAD2 = '#880000'
+GRAD3 = '#770000'
+GRAD4 = '#660000'
+
+# OS module
+[os]
+disabled = false
+symbols = { Windows = " ", Debian = " " }
+style = "fg:#FFFFFF bg:#AA0000"
+format = "$symbol"
+
+# Username module
+[username]
+show_always = true
+format = "$user"
+style = "fg:#FFFFFF bg:#AA0000"
+
+# Fill module
+[fill]
+symbol = "─"
+style = "bold #AA0000"
+
+# Directory module
+[directory]
+format = "$path"
+truncation_length = 3
+truncation_symbol = "…/"
+style = "fg:#FFFFFF bg:#AA0000"
+
+[directory.substitutions]
+"Documents" = "󰈙 "
+"Downloads" = " "
+"Music" = " "
+"Pictures" = " "
+
+# Git branch
+[git_branch]
+symbol = " "
+format = "[ $symbol$branch ](fg:#FFFFFF bg:#AA0000)"
+
+# Time
+[time]
+use_12hr = true
+disabled = false
+time_format = "%I:%M %p"
+format = '[$time]($style)'
+style = "fg:#FFFFFF bg:#AA0000"
+
+# Command duration
+[cmd_duration]
+show_milliseconds = true
+min_time = 0
+format = "[$duration]($style)"
+style = "fg:#FFFFFF bg:#AA0000"
+
+# Character
+[character]
+success_symbol = "[❯](fg:#FFFFFF)"
+error_symbol = "[❯](fg:#FFFFFF)"
+
+# ------------------------------------------------------------
+# Módulos de linguagem – formato simplificado e sem erros
+# Mostram apenas versão + símbolo (ambos em branco) sobre fundo vermelho
+# ------------------------------------------------------------
+
+[python]
+symbol = ""
+format = "[($version) $symbol](fg:#FFFFFF bg:#AA0000)"
+
+[nodejs]
+symbol = ""
+format = "[($version) $symbol](fg:#FFFFFF bg:#AA0000)"
+
+[rust]
+symbol = ""
+format = "[($version) $symbol](fg:#FFFFFF bg:#AA0000)"
+
+[java]
+symbol = ""
+format = "[($version) $symbol](fg:#FFFFFF bg:#AA0000)"
+
+[golang]
+symbol = ""
+format = "[($version) $symbol](fg:#FFFFFF bg:#AA0000)"
+
+[php]
+symbol = ""
+format = "[($version) $symbol](fg:#FFFFFF bg:#AA0000)"
+
+[ruby]
+symbol = ""
+format = "[($version) $symbol](fg:#FFFFFF bg:#AA0000)"
+
+[c]
+symbol = ""
+format = "[($version) $symbol](fg:#FFFFFF bg:#AA0000)"
+
+[swift]
+symbol = ""
+format = "[($version) $symbol](fg:#FFFFFF bg:#AA0000)"
+
+[kotlin]
+symbol = ""
+format = "[($version) $symbol](fg:#FFFFFF bg:#AA0000)"
+
+[lua]
+symbol = ""
+format = "[($version) $symbol](fg:#FFFFFF bg:#AA0000)"
+
+[terraform]
+symbol = ""
+format = "[($version) $symbol](fg:#FFFFFF bg:#AA0000)"
+
+[docker_context]
+symbol = ""
+format = "[($version) $symbol](fg:#FFFFFF bg:#AA0000)"
+
+[haskell]
+symbol = ""
+format = "[($version) $symbol](fg:#FFFFFF bg:#AA0000)"
+
+[elixir]
+symbol = ""
+format = "[($version) $symbol](fg:#FFFFFF bg:#AA0000)"
+
+[dart]
+symbol = ""
+format = "[($version) $symbol](fg:#FFFFFF bg:#AA0000)"
+
+[zig]
+symbol = ""
+format = "[($version) $symbol](fg:#FFFFFF bg:#AA0000)"
