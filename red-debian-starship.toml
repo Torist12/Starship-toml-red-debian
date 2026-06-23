@@ -64,11 +64,12 @@ symbols = { Windows = " ", Debian = " " }
 style = "fg:#FFFFFF bg:#AA0000"
 format = "$symbol"
 
-# Username module
+# Username module – corrigido: style_user e style_root
 [username]
 show_always = true
 format = "$user"
-style = "fg:#FFFFFF bg:#AA0000"
+style_user = "fg:#FFFFFF bg:#AA0000"
+style_root = "fg:#FFFFFF bg:#AA0000"
 
 # Fill module
 [fill]
@@ -114,8 +115,8 @@ success_symbol = "[❯](fg:#FFFFFF)"
 error_symbol = "[❯](fg:#FFFFFF)"
 
 # ------------------------------------------------------------
-# Módulos de linguagem – formato simplificado e sem erros
-# Mostram apenas versão + símbolo (ambos em branco) sobre fundo vermelho
+# Módulos de linguagem – formato simples e sem erros
+# Mostram versão + símbolo (ambos em branco) sobre fundo vermelho
 # ------------------------------------------------------------
 
 [python]
